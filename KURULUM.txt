@@ -1,0 +1,13 @@
+ROBO TEMİZLİK — iPhone web uygulaması (PWA)
+
+1. ZIP arşivindeki index.html, manifest.webmanifest, sw.js, icon.png ve icon-512.png dosyalarını GitHub Pages üzerinden yayınlanan yeni bir depo/klasöre birlikte yükle. Dosyalar aynı klasörde kalmalı.
+2. GitHub deposunda Settings > Pages > Deploy from a branch > main / root seç (yeni depo için).
+3. iPhone Safari'de oluşan HTTPS adresini aç. Oyunun menüsünde "Çevrimdışı oyun hazır" yazısını gör.
+4. Safari Paylaş > Ana Ekrana Ekle > Ekle. Varsa Web Uygulaması Olarak Aç seçeneğini açık bırak.
+5. Ana ekrandan uygulamayı ilk defa internetle aç. Sonra uçak modunda dene.
+
+Oyun: Robot ve ev seç. Haritada bir noktaya dokun veya yön tuşlarına basılı tut. Toz ve çöpler için Süpür, sıvılar için Paspas. Paspas modunda halılara girilemez. Tüm kirleri temizle ve İstasyona dön. Puan ve yıldızlar cihazda saklanır.
+
+İnternetsiz oyun, yerel vektör robot çizimleriyle çalışır. Menü ve harita, ürün fotoğrafları erişilebilirse onları kullanır; fotoğraflar yüklenemezse çizimlere döner. Ürün fotoğrafları internet üzerinden isteğe bağlı yüklenir; bu arşivde fotoğraf dosyaları yer almıyor. Xiaomi ve Dreame fotoğrafları üretici kaynakları, Roborock görseli perakendeci, Philips görseli 3B model kaynağıdır. Bu oyun markalarla bağlantılı değildir.
+
+Not: HTML dosyası yerel olarak açıldığında oyun kodu dış bağlantıya gerek duymaz, fakat iOS Dosyalar önizlemesi JavaScript'i çalıştırmayabilir. Ana ekran ve güvenilir çevrimdışı açılış için yukarıdaki HTTPS PWA kurulumu gerekir. iPhone üzerinde fiziksel test yapılmamıştır.
